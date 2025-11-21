@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EditKaro.in - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <video autoplay muted loop id="bgVideo">
+    <source src="bgvideo.mp4" type="video/mp4">
+</video>
+
+<div id="darkOverlay"></div>
+
+
+<header class="modern-header">
+    <div class="header-glow"></div>
+    <h1>Editkaro.in</h1>
+    <p>Creative • Modern • Professional Video Editing</p>
+</header>
+
+
+<section class="hero">
+    <h2>Our Portfolio</h2>
+    <p>Explore our best video editing work</p>
+</section>
+
+<!-- FILTER BUTTONS -->
+<div class="filter-buttons">
+    <button class="filter-btn active" data-category="all">All</button>
+    <button class="filter-btn" data-category="short">Short Form</button>
+    <button class="filter-btn" data-category="long">Long Form</button>
+    <button class="filter-btn" data-category="gaming">Gaming</button>
+    <button class="filter-btn" data-category="football">Football</button>
+    <button class="filter-btn" data-category="ads">Ads</button>
+    <button class="filter-btn" data-category="anime">Anime</button>
+    <button class="filter-btn" data-category="color">Color Grading</button>
+    <button class="filter-btn" data-category="documentary">Documentary</button>
+</div>
+
+<!-- VIDEO GALLERY -->
+<div class="video-gallery">
+
+    <!-- SHORT FORM -->
+    <div class="video-card" data-category="short">
+        <video src="short1.mp4" autoplay muted loop></video>
+        <h3>Short Form Edit 1</h3>
+    </div>
+
+    <div class="video-card" data-category="short">
+        <video src="short2.mp4" autoplay muted loop></video>
+        <h3>Short Form Edit 2</h3>
+    </div>
+
+    <!-- LONG FORM -->
+    <div class="video-card" data-category="long">
+        <video src="Longform1.mp4" autoplay muted loop></video>
+        <h3>Long Form Edit 1</h3>
+    </div>
+
+    <div class="video-card" data-category="long">
+        <video src="Longform2.mp4" autoplay muted loop></video>
+        <h3>Long Form Edit 2</h3>
+    </div>
+
+    <!-- GAMING -->
+    <div class="video-card" data-category="gaming">
+        <video src="Gaming1.mp4" autoplay muted loop></video>
+        <h3>Gaming Edit 1</h3>
+    </div>
+
+    <div class="video-card" data-category="gaming">
+        <video src="Gaming2.mp4" autoplay muted loop></video>
+        <h3>Gaming Edit 2</h3>
+    </div>
+
+    <!-- FOOTBALL -->
+    <div class="video-card" data-category="football">
+        <video src="FootBall1.mp4" autoplay muted loop></video>
+        <h3>Football Edit 1</h3>
+    </div>
+
+    <div class="video-card" data-category="football">
+        <video src="FootBall2.mp4" autoplay muted loop></video>
+        <h3>Football Edit 2</h3>
+    </div>
+
+    <!-- ADS -->
+    <div class="video-card" data-category="ads">
+        <video src="AD1.mp4" autoplay muted loop></video>
+        <h3>Ad Edit 1</h3>
+    </div>
+
+    <div class="video-card" data-category="ads">
+        <video src="Ad2.mp4" autoplay muted loop></video>
+        <h3>Ad Edit 2</h3>
+    </div>
+
+    <!-- COLOR GRADING -->
+    <div class="video-card" data-category="color">
+        <video src="Color1.mp4" autoplay muted loop></video>
+        <h3>Color Grading 1</h3>
+    </div>
+
+    <div class="video-card" data-category="color">
+        <video src="Color2.mp4" autoplay muted loop></video>
+        <h3>Color Grading 2</h3>
+    </div>
+
+    <!-- DOCUMENTARY -->
+    <div class="video-card" data-category="documentary">
+        <video src="Documentary.mp4" autoplay muted loop></video>
+        <h3>Documentary Edit</h3>
+    </div>
+
+</div>
+
+<script>
+// FILTER SYSTEM
+const buttons = document.querySelectorAll('.filter-btn');
+const cards = document.querySelectorAll('.video-card');
+
+buttons.forEach(btn => {
+    btn.addEventListener('click', () => {
+        buttons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        const category = btn.dataset.category;
+
+        cards.forEach(card => {
+            card.style.display =
+                category === "all" || card.dataset.category === category
+                ? "block"
+                : "none";
+        });
+    });
+});
+
+// SOUND ON CLICK
+document.querySelectorAll("video").forEach(video => {
+    video.addEventListener("click", () => {
+        video.muted = !video.muted; // toggle audio
+    });
+});
+</script>
+
+</body>
+</html>
