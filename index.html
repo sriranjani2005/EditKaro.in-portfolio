@@ -1,149 +1,163 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EditKaro.in - Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EditKaro.in - Portfolio</title>
+<link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <video autoplay muted loop id="bgVideo">
-    <source src="bgvideo.mp4" type="video/mp4">
+
+<!-- FULLSCREEN BACKGROUND VIDEO -->
+<video autoplay muted loop playsinline id="bgVideo">
+  <source src="bgvideo.mp4" type="video/mp4">
 </video>
-
-<div id="darkOverlay"></div>
-
+<div class="overlay"></div>
 
 <header class="modern-header">
-    <div class="header-glow"></div>
-    <h1>Editkaro.in</h1>
-    <p>Creative • Modern • Professional Video Editing</p>
+  <h1>Editkaro.in</h1>
+  <p>Creative • Modern • Professional Video Editing</p>
 </header>
 
-
 <section class="hero">
-    <h2>Our Portfolio</h2>
-    <p>Explore our best video editing work</p>
+  <h2>Our Portfolio</h2>
+  <p>Explore our best video editing work</p>
 </section>
 
 <!-- FILTER BUTTONS -->
 <div class="filter-buttons">
-    <button class="filter-btn active" data-category="all">All</button>
-    <button class="filter-btn" data-category="short">Short Form</button>
-    <button class="filter-btn" data-category="long">Long Form</button>
-    <button class="filter-btn" data-category="gaming">Gaming</button>
-    <button class="filter-btn" data-category="football">Football</button>
-    <button class="filter-btn" data-category="ads">Ads</button>
-    <button class="filter-btn" data-category="anime">Anime</button>
-    <button class="filter-btn" data-category="color">Color Grading</button>
-    <button class="filter-btn" data-category="documentary">Documentary</button>
+  <button class="filter-btn active" data-category="all">All</button>
+  <button class="filter-btn" data-category="short">Short Form</button>
+  <button class="filter-btn" data-category="long">Long Form</button>
+  <button class="filter-btn" data-category="gaming">Gaming</button>
+  <button class="filter-btn" data-category="football">Football</button>
+  <button class="filter-btn" data-category="ads">Ads</button>
+  <button class="filter-btn" data-category="color">Color Grading</button>
+  <button class="filter-btn" data-category="documentary">Documentary</button>
 </div>
 
 <!-- VIDEO GALLERY -->
 <div class="video-gallery">
 
-    <!-- SHORT FORM -->
-    <div class="video-card" data-category="short">
-        <video src="short1.mp4" autoplay muted loop></video>
-        <h3>Short Form Edit 1</h3>
-    </div>
+ <div class="video-card" data-category="short">
+  <a href="https://youtube.com/shorts/9WoNgYMixw8?si=xX2i7rr7I_jrKrNP" target="_blank">
+    <iframe src="https://www.youtube.com/embed/9WoNgYMixw8?controls=0&mute=1&autoplay=1&loop=1&playlist=9WoNgYMixw8"
+            allow="autoplay" loading="lazy"></iframe>
+  </a>
+  <h3>Short Form Edit 1</h3>
+</div>
 
-    <div class="video-card" data-category="short">
-        <video src="short2.mp4" autoplay muted loop></video>
-        <h3>Short Form Edit 2</h3>
-    </div>
 
-    <!-- LONG FORM -->
-    <div class="video-card" data-category="long">
-        <video src="Longform1.mp4" autoplay muted loop></video>
-        <h3>Long Form Edit 1</h3>
-    </div>
 
-    <div class="video-card" data-category="long">
-        <video src="Longform2.mp4" autoplay muted loop></video>
-        <h3>Long Form Edit 2</h3>
-    </div>
+  <div class="video-card" data-category="short">
+    <a href="https://youtube.com/shorts/xQknAlRnaM4?si=8dzuuJUD9BMjyCSt" target="_blank">
+      <iframe src="https://www.youtube.com/embed/xQknAlRnaM4?controls=0&mute=1&autoplay=1&loop=1" allow="autoplay" loading="lazy"></iframe>
+    </a>
+    <h3>Short Form Edit 2</h3>
+  </div>
 
-    <!-- GAMING -->
-    <div class="video-card" data-category="gaming">
-        <video src="Gaming1.mp4" autoplay muted loop></video>
-        <h3>Gaming Edit 1</h3>
-    </div>
+  <div class="video-card" data-category="long">
+    <a href="https://youtu.be/1D-AUuUCuLI?si=4wqNyK93A6Tf0E6v" target="_blank">
+      <iframe src="https://www.youtube.com/embed/1D-AUuUCuLI?controls=0&mute=1&autoplay=1&loop=1" allow="autoplay" loading="lazy"></iframe>
+    </a>
+    <h3>Long Form Edit 1</h3>
+  </div>
 
-    <div class="video-card" data-category="gaming">
-        <video src="Gaming2.mp4" autoplay muted loop></video>
-        <h3>Gaming Edit 2</h3>
-    </div>
+  <div class="video-card" data-category="long">
+    <a href="https://youtu.be/IAG2WnEDOoU?si=onEwaj0XGIFwDdTi" target="_blank">
+      <iframe src="https://www.youtube.com/embed/IAG2WnEDOoU?controls=0&mute=1&autoplay=1&loop=1" allow="autoplay" loading="lazy"></iframe>
+    </a>
+    <h3>Long Form Edit 2</h3>
+  </div>
 
-    <!-- FOOTBALL -->
-    <div class="video-card" data-category="football">
-        <video src="FootBall1.mp4" autoplay muted loop></video>
-        <h3>Football Edit 1</h3>
-    </div>
+  <div class="video-card" data-category="gaming">
+    <a href="https://youtube.com/shorts/Zy_zWzDfz48?si=-Wh1Vn3zlZ4eObua" target="_blank">
+      <iframe src="https://www.youtube.com/embed/Zy_zWzDfz48?controls=0&mute=1&autoplay=1&loop=1" allow="autoplay" loading="lazy"></iframe>
+    </a>
+    <h3>Gaming Edit 1</h3>
+  </div>
 
-    <div class="video-card" data-category="football">
-        <video src="FootBall2.mp4" autoplay muted loop></video>
-        <h3>Football Edit 2</h3>
-    </div>
+  <div class="video-card" data-category="gaming">
+    <a href="https://youtube.com/shorts/ERKjaiePKho?si=GQTPIlC0Iv8BEdYv" target="_blank">
+      <iframe src="https://www.youtube.com/embed/ERKjaiePKho?controls=0&mute=1&autoplay=1&loop=1" allow="autoplay" loading="lazy"></iframe>
+    </a>
+    <h3>Gaming Edit 2</h3>
+  </div>
 
-    <!-- ADS -->
-    <div class="video-card" data-category="ads">
-        <video src="AD1.mp4" autoplay muted loop></video>
-        <h3>Ad Edit 1</h3>
-    </div>
+  <div class="video-card" data-category="football">
+    <a href="https://youtube.com/shorts/y02mOQudT3E?si=IfZuLnx7ud5KHzgY" target="_blank">
+      <iframe src="https://www.youtube.com/embed/y02mOQudT3E?controls=0&mute=1&autoplay=1&loop=1" allow="autoplay" loading="lazy"></iframe>
+    </a>
+    <h3>Football Edit 1</h3>
+  </div>
 
-    <div class="video-card" data-category="ads">
-        <video src="Ad2.mp4" autoplay muted loop></video>
-        <h3>Ad Edit 2</h3>
-    </div>
+  <div class="video-card" data-category="football">
+  <a href="https://youtube.com/shorts/d9bAGLoc43c?si=QXGkni9Buxedo5cn" target="_blank">
+    <iframe src="https://www.youtube.com/embed/d9bAGLoc43c?controls=0&mute=1&autoplay=1&loop=1&playlist=d9bAGLoc43c"
+            allow="autoplay" loading="lazy"></iframe>
+  </a>
+  <h3>Football Edit 2</h3>
+</div>
 
-    <!-- COLOR GRADING -->
-    <div class="video-card" data-category="color">
-        <video src="Color1.mp4" autoplay muted loop></video>
-        <h3>Color Grading 1</h3>
-    </div>
 
-    <div class="video-card" data-category="color">
-        <video src="Color2.mp4" autoplay muted loop></video>
-        <h3>Color Grading 2</h3>
-    </div>
 
-    <!-- DOCUMENTARY -->
-    <div class="video-card" data-category="documentary">
-        <video src="Documentary.mp4" autoplay muted loop></video>
-        <h3>Documentary Edit</h3>
-    </div>
+  <div class="video-card" data-category="ads">
+    <a href="https://youtu.be/tUUhwqKHibc?si=RxEzSkHU20RcEmNh" target="_blank">
+      <iframe src="https://www.youtube.com/embed/tUUhwqKHibc?controls=0&mute=1&autoplay=1&loop=1" allow="autoplay" loading="lazy"></iframe>
+    </a>
+    <h3>Ad Edit 1</h3>
+  </div>
+
+  <div class="video-card" data-category="ads">
+    <a href="https://youtu.be/FMOH3J7di20?si=6q3Bq3Q7zCnJKmhC" target="_blank">
+      <iframe src="https://www.youtube.com/embed/FMOH3J7di20?controls=0&mute=1&autoplay=1&loop=1" allow="autoplay" loading="lazy"></iframe>
+    </a>
+    <h3>Ad Edit 2</h3>
+  </div>
+
+  <div class="video-card" data-category="color">
+    <a href="https://youtu.be/-niUBSx3PKQ?si=YcPwo6f125VLEGlr" target="_blank">
+      <iframe src="https://www.youtube.com/embed/-niUBSx3PKQ?controls=0&mute=1&autoplay=1&loop=1" allow="autoplay" loading="lazy"></iframe>
+    </a>
+    <h3>Color Grading 1</h3>
+  </div>
+
+  <div class="video-card" data-category="color">
+    <a href="https://youtu.be/SXkt7BVENYc?si=NV3V7jnqomq_DAY8" target="_blank">
+      <iframe src="https://www.youtube.com/embed/SXkt7BVENYc?controls=0&mute=1&autoplay=1&loop=1" allow="autoplay" loading="lazy"></iframe>
+    </a>
+    <h3>Color Grading 2</h3>
+  </div>
+
+  <div class="video-card" data-category="documentary">
+    <a href="https://youtu.be/-M_JxRBQtUQ?si=qSyY1l6vHxHKs8Jj" target="_blank">
+      <iframe src="https://www.youtube.com/embed/-M_JxRBQtUQ?controls=0&mute=1&autoplay=1&loop=1" allow="autoplay" loading="lazy"></iframe>
+    </a>
+    <h3>Documentary Edit</h3>
+  </div>
 
 </div>
 
 <script>
-// FILTER SYSTEM
-const buttons = document.querySelectorAll('.filter-btn');
-const cards = document.querySelectorAll('.video-card');
+  // FILTER CATEGORY SYSTEM
+  const buttons = document.querySelectorAll('.filter-btn');
+  const cards = document.querySelectorAll('.video-card');
 
-buttons.forEach(btn => {
+  buttons.forEach(btn => {
     btn.addEventListener('click', () => {
-        buttons.forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
+      buttons.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const category = btn.dataset.category;
 
-        const category = btn.dataset.category;
-
-        cards.forEach(card => {
-            card.style.display =
-                category === "all" || card.dataset.category === category
-                ? "block"
-                : "none";
-        });
+      cards.forEach(card => {
+        card.style.display =
+          category === "all" || card.dataset.category === category
+          ? "block"
+          : "none";
+      });
     });
-});
-
-// SOUND ON CLICK
-document.querySelectorAll("video").forEach(video => {
-    video.addEventListener("click", () => {
-        video.muted = !video.muted; // toggle audio
-    });
-});
+  });
 </script>
 
 </body>
